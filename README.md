@@ -6,7 +6,8 @@
 | **Tên dự án** | Upload nhiều file |
 | **Nhóm** | `NET_262701303_13` |
 | **Giảng viên** | `Mai Ngọc Châu` |
-| **Video demo** | `<Dán link YouTube Public/Unlisted tại đây>` |
+| **Video demo** | `<https://youtu.be/iaKxc63YK90>` |
+| **Link tài liệu ở cuối README**|
  
 ## 1. Giới thiệu
  
@@ -192,11 +193,11 @@ Kết quả, cấu hình máy, dữ liệu đầu vào và bằng chứng nằm 
  
 | STT | Họ tên | MSSV | Vai trò | Công việc |
 |---|---|---|---|---|
-| 1 | Trương Thành Đạt | 079206016971 | Leader, Server core | Kiến trúc, protocol, tích hợp, README, video |
-| 2 | Trần Nguyễn Du | 080206009191 | Server validation, log, bảo mật | Kiểm tra dữ liệu, log, cấu hình, kiểm thử |
-| 3 | Sử Quốc Duy | 056206005633 | Client network | Hàng đợi, đồng thời, tốc độ, timeout, kiểm thử |
-| 4 | Trần Minh Tuyển | 056206005060 | Client GUI | Kéo thả, trạng thái, tiến trình, kiểm thử |
-| 5 | Huỳnh Khánh Vân | 072305001573 | QA, slide | Kiểm thử, PPTX |
+| 1 | Trương Thành Đạt | 079206016971 | Leader, Server core | Kiến trúc, protocol, tích hợp, README|
+| 2 | Trần Nguyễn Du | 080206009191 | Server validation, log, bảo mật | Kiểm tra dữ liệu, log, cấu hình |
+| 3 | Sử Quốc Duy | 056206005633 | Client network | Hàng đợi, đồng thời, tốc độ, timeout |
+| 4 | Trần Minh Tuyển | 056206005060 | Client GUI | Kéo thả, trạng thái, tiến trình |
+| 5 | Huỳnh Khánh Vân | 072305001573 | QA, slide, Tester | Kiểm thử, PPTX |
  
 ## 10. Tài liệu
  
